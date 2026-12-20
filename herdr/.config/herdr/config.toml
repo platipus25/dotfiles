@@ -1,0 +1,20 @@
+onboarding = false
+[theme]
+name = "vesper"
+auto_switch = false
+
+[ui]
+pane_gaps = false
+pane_outer_borders = false
+prompt_new_tab_name = false
+status_indicators = "symbols"
+
+agent_panel_sort = "spaces"
+[ui.toast]
+delivery = "terminal"
+
+[keys]
+prefix = "ctrl+b"
+detach = "prefix+d"
+split_vertical = ["prefix+v", "prefix+%"]
+split_horizontal = ["prefix+minus", "prefix+\""]
